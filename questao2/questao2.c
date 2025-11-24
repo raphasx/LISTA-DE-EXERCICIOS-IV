@@ -26,7 +26,7 @@ int main(){
 	}
 	
 	
-	printf("=======Lista de alunos========== \n\n\n");
+	printf("=Lista de alunos= \n\n\n");
 	for(int i=0; i<5; i++){
 		printf("Nome do aluno %d : %s\n", i+1, alunos[i].nome);
 		printf("Idade %d : %d\n", i, alunos[i].idade);
@@ -35,4 +35,5 @@ int main(){
 	}
 	
 	return 0;
+
 }
